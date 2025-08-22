@@ -1,0 +1,81 @@
+
+body {
+  background-color: rgb(244, 241, 241); /* color de fondo de todo el cuerpo */
+}
+h1 {
+  color: blue;
+  font-size: 2em;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  margin: 10px;
+  padding: 5px;
+}
+.parrafo1{
+  width: 95%; /* Ancho del contenedor */
+  border: 0px solid black; /* Para visualizar el contenedor */
+  word-wrap: break-word; /* Permite que las palabras se rompan */
+  text-align: justify;
+  font-size: 2vw;
+  overflow:auto;
+  
+}
+
+
+/* --- Propiedades para el menu horizontal--- */
+ul {
+    list-style-type: none; 
+    margin: 0; 
+    padding: 0; 
+    background-color: black; 
+
+}
+
+li {
+  /* para los elementos del menu*/
+  float: left; /* Hace que los ítems de lista se alineen horizontalmente */
+  
+  
+ /* --- Propiedad: border-right --- */
+  border-right: 2px solid black, 12, 12), 12); /* Añade un borde a la derecha como separador */
+}
+
+
+li a {
+    /* --- Propiedad: display --- */
+    display: block; /* Permite controlar padding/margin y hace el área cliqueable */
+    
+    /* --- Propiedad: color --- */
+    color: black; /* Color del texto */
+          /* --- Propiedad: text-align --- */
+    text-align: center; /* Centra el texto dentro del área del enlace */
+          /* --- Propiedad: padding --- */
+    padding: 14px 16px; /* Espacio interno del "botón" */
+          /* --- Propiedad: text-decoration --- */
+    text-decoration: none; /* Elimina el subrayado */
+        }
+
+/* --- Pseudo-clase: :hover --- */
+li a:hover {
+
+     
+     background-color: #111; /* Fondo oscuro al pasar el ratón */
+     
+          /* --- Propiedad: color --- */
+    color: black; /* Mantiene el color del texto */
+        }
+
+/* Estilo para el enlace activo */
+.active {
+    
+  background-color:rgb(12, 12, 173); /* Fondo para activo */
+   
+  color: white; /* Texto blanco para activo */
+    }
+
+/* Estilo para limpiar el float después de la lista */
+.clearfix::after {
+        content: "";
+        display: table;
+        clear: both;
+    }
